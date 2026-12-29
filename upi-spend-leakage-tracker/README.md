@@ -1,5 +1,5 @@
 # RupeePulse — UPI Spend-Leakage & Anomaly Intelligence
-
+**Live Demo:** [RupeePulse on Streamlit Cloud](https://upi-spend-leakage-tracker-by-sahithi.streamlit.app/)
 An interactive fintech analytics dashboard built with **Python, Streamlit, Plotly, and Scikit-learn** that audits UPI/bank statement exports (`.xlsx`, `.xls`, `.csv`) to uncover recurring subscription leakage and flag unusual debit transactions.
 
 ## Key Features
